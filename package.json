@@ -1,0 +1,50 @@
+{
+  "name": "chat-tree",
+  "version": "1.0.0",
+  "description": "A chat history that can branch: edit a message, regenerate an answer, fork anywhere, compare branches, and always get the plain message list for the current branch. Serialisable, zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/t.test.js"
+  },
+  "keywords": [
+    "chat",
+    "conversation",
+    "branching",
+    "tree",
+    "history",
+    "llm",
+    "messages",
+    "edit",
+    "regenerate",
+    "fork",
+    "agent",
+    "ai"
+  ],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrahmadhassankhan/chat-tree.git"
+  },
+  "homepage": "https://github.com/mrahmadhassankhan/chat-tree#readme",
+  "bugs": {
+    "url": "https://github.com/mrahmadhassankhan/chat-tree/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
